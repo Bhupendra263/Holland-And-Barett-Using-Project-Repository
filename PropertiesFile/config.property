@@ -1,0 +1,9 @@
+ChromeDriver = C:\\SeleniumJars\\ObjectRepository_03\\ChromeBrowserJars\\chromedriver.exe
+FirefoxDriver = C:\\SeleniumJars\\ObjectRepository_03\\FirefoxBrowserJars\\geckodriver.exe
+EdgeDriver = C:\\SeleniumJars\\ObjectRepository_03\\EdgeBrowserJars\\msedgedriver.exe
+
+baseUrl=  https://auth.hollandandbarrett.com/u/login?
+Uname= username
+Psd = password
+SignIn=//button[normalize-space()='Sign In']
+ExcelSheet=C:\\SeleniumJars\\ObjectRepository_02\\TestData\\TestData_01.xlsx
